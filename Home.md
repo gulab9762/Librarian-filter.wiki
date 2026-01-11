@@ -1,5 +1,23 @@
 # Welcome to the Librarian-filter wiki!
 
+## Mod not working ?
+
+Villager reroll wont work due to common issues
+
+1. Mod not installed properly on server/single player, check in mods folder if mod jar is present - e.g, easyLibrarianTrade-fabric-1.21.10-1.0.3.jar
+
+2. Mod is purely server side, you need to have it installed on the server mods folder where its hosted (Check with server admin)
+
+3. Conflicting mod is there which changes villager trading mechanics (Villager trading rebalance, retraining, recycle trade etc). Temporary disable those do reroll and enable again if required
+
+4. Text on sign is incorrect, correct syntaxts{enchantmentName}   -> gives book name starting with and its max available level  e.g - mending (gives mending 1). eff (Efficiency 5){enchantmentName} {level} {maxPrice}
+
+5. You have to **Right click lectern** to trigger reroll  after sign text is placed on lectern
+
+6. Some enchantments wont be available from villager as they are not in loot table ->  Soul Speed, Swift Sneak, and Wind Burst
+
+7. Mod is fabric only, forge mod will be available in future
+
 ## Below books cannot be traded from villagers
 
 Soul Speed-  Trade with piglins

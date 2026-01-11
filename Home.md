@@ -3,7 +3,6 @@
 ## What to type on signboard
 
 Feather Falling = feather_falling
-
 Depth Strider = depth_strider
 Aqua Affinity = aqua_affinity
 Fire Protection = fire_protection

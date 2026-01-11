@@ -68,11 +68,7 @@ Sharpness = sharpness
 
 Silk Touch = silk_touch
 
-Smite = smite
-
-Soul Speed = soul_speed
-
-Swift Sneak = swift_sneak
+Smite = smite 
 
 Sweeping Edge = sweeping_edge
 

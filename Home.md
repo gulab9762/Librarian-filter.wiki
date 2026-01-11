@@ -1,5 +1,13 @@
 # Welcome to the Librarian-filter wiki!
 
+## Below books cannot be traded from villagers
+
+Soul Speed-  Trade with piglins
+
+Swift Sneak- Explore ancient cities
+
+Wind Burst- Explore trial chambers
+
 ## What to type on signboard
 
 Aqua Affinity = aqua_affinity
@@ -8,11 +16,15 @@ Bane of Arthropods = bane_of_arthropods
 
 Blast Protection = blast_protection
 
+Breach = breach
+
 Channeling = channeling
 
 Curse of Binding = curse_of_binding
 
 Curse of Vanishing = curse_of_vanishing
+
+Density = density
 
 Depth Strider = depth_strider
 
@@ -68,7 +80,7 @@ Sharpness = sharpness
 
 Silk Touch = silk_touch
 
-Smite = smite 
+Smite = smite
 
 Sweeping Edge = sweeping_edge
 

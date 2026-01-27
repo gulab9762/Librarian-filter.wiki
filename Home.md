@@ -26,7 +26,7 @@ Swift Sneak- Explore ancient cities
 
 Wind Burst- Explore trial chambers
 
-## What to type on signboard
+## What to type on signboard (By default level will max available, add number after space for lower level enchantments )
 
 Aqua Affinity = aqua_affinity
 

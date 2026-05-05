@@ -100,7 +100,7 @@ Silk Touch = silk_touch
 
 Smite = smite
 
-Sweeping Edge = sweeping_edge
+Sweeping Edge = sweeping
 
 Thorns = thorns
 

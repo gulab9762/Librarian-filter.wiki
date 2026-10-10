@@ -105,3 +105,31 @@ Sweeping Edge = sweeping
 Thorns = thorns
 
 Unbreaking = unbreaking
+
+
+# Commands
+
+---
+
+### Core Commands
+
+| Command | One-Liner Description | Requirements |
+| :--- | :--- | :--- |
+| `/reroll config` | Opens the graphical configuration screen to manage mod settings. | OP / Singleplayer Owner |
+| `/reroll config toggle <option>` | Toggles a specific configuration setting on or off without opening the GUI. | OP / Singleplayer Owner |
+| `/reroll find <query>` | Scans all loaded villagers within 128 blocks for an enchantment matching `<query>` and highlights them with the Glowing effect for 30 seconds. | None |
+| `/reroll setup` | Spawns a pre-built glass reroll testing booth with a villager, lectern, and filter sign in front of the player. | Creative Mode |
+
+---
+
+### Config Toggle Subcommands (`/reroll config toggle <option>`)
+
+| Subcommand | One-Liner Description |
+| :--- | :--- |
+| `/reroll config toggle enableReroll` | Toggles whether the automatic trade rerolling functionality is globally enabled. |
+| `/reroll config toggle enableEachLevelReroll` | Toggles whether villagers that already have XP / levels can still be rerolled. |
+| `/reroll config toggle disableTradeRebalance` | Toggles whether Minecraft 1.20.2+ experimental Trade Rebalance biome restrictions are disabled. |
+| `/reroll config toggle enableSignSuggestions` | Toggles the real-time visual autocomplete suggestions overlay when typing enchantment names on signs. |
+| `/reroll config toggle allowTreasureEnchantments` | Toggles whether treasure-tier enchantments (e.g., Mending, Soul Speed, Swift Sneak) are allowed to be rerolled. |
+
+---

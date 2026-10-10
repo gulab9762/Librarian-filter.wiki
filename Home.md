@@ -135,7 +135,7 @@ Unbreaking = unbreaking
 ---
 
 
-#### How to start Local AI (local LLM):
+# How to start Local AI (local LLM):
 1. Download Ollama from https://ollama.com
 2. Open terminal/PowerShell and run:
    ```bash
@@ -143,3 +143,4 @@ Unbreaking = unbreaking
    ```
    *(Or for lower-spec PCs: `ollama run qwen2.5-coder:1.5b` or `ollama run llama3.2`)*
 3. If Ollama is not running, the mod will remind you in game chat with instructions and a link!
+4. To change the model or URL, edit `config/librarian-filter.json` (`"ollamaModel"` and `"ollamaUrl"`).

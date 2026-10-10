@@ -119,7 +119,7 @@ Unbreaking = unbreaking
 | `/reroll config toggle <option>` | Toggles a specific configuration setting on or off without opening the GUI. | OP / Singleplayer Owner |
 | `/reroll find <query>` | Scans all loaded villagers within 128 blocks for an enchantment matching `<query>` and highlights them with the Glowing effect for 30 seconds. | None |
 | `/reroll setup` | Spawns a pre-built glass reroll testing booth with a villager, lectern, and filter sign in front of the player. | Creative Mode |
-
+| `/reroll ai <prompt>` | Local AI based debugging | OP / Singleplayer Owner |
 ---
 
 ### Config Toggle Subcommands (`/reroll config toggle <option>`)
